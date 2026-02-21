@@ -1,0 +1,27 @@
+{
+  "name": "ai-risk-profiling-chatbot",
+  "version": "1.0.0",
+  "description": "AI-based chatbot for risk profiling in microinsurance",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "jest",
+    "web": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "joi": "^17.9.2",
+    "uuid": "^9.0.0",
+    "cors": "^2.8.5",
+    "openai": "^4.20.1",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "jest": "^29.5.0",
+    "nodemon": "^2.0.22"
+  },
+  "keywords": ["chatbot", "microinsurance", "risk-profiling", "ai"],
+  "author": "",
+  "license": "MIT"
+}

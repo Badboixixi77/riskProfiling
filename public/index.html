@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Risk Profiling Chatbot - Microinsurance</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-robot"></i>
+                    <h1>AI Risk Profiling Chatbot</h1>
+                </div>
+                <p class="subtitle">Personalized Microinsurance Recommendations through Conversation</p>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <!-- Chat Interface -->
+            <div class="chat-container">
+                <div class="chat-header">
+                    <div class="chat-status">
+                        <div class="status-indicator" id="statusIndicator"></div>
+                        <span id="statusText">Ready to chat</span>
+                    </div>
+                    <button id="newChatBtn" class="new-chat-btn">
+                        <i class="fas fa-plus"></i> New Chat
+                    </button>
+                </div>
+
+                <div class="chat-messages" id="chatMessages">
+                    <div class="welcome-message">
+                        <div class="bot-avatar">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="message-content">
+                            <h3>Welcome to AI Risk Profiling!</h3>
+                            <p>I'm here to help you find the perfect microinsurance coverage for your needs. I'll ask you some questions about yourself and your family to provide personalized recommendations.</p>
+                            <p>Click "Start Conversation" below to begin!</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chat-input-container">
+                    <div class="chat-input-wrapper">
+                        <input type="text" id="messageInput" placeholder="Type your message here..." disabled>
+                        <button id="sendBtn" class="send-btn" disabled>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                    <button id="startChatBtn" class="start-chat-btn">
+                        <i class="fas fa-comments"></i>
+                        Start Conversation
+                    </button>
+                </div>
+            </div>
+
+            <!-- Results Section -->
+            <div id="resultsSection" class="results-section" style="display: none;">
+                <div class="section-header">
+                    <i class="fas fa-chart-pie"></i>
+                    <h2>Your Risk Assessment Results</h2>
+                </div>
+
+                <div id="riskProfile" class="risk-profile"></div>
+                <div id="recommendations" class="recommendations"></div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2024 AI Risk Profiling Chatbot. Empowering microinsurance decisions through AI conversation.</p>
+        </footer>
+    </div>
+
+    <div id="loadingOverlay" class="loading-overlay" style="display: none;">
+        <div class="loading-content">
+            <div class="spinner"></div>
+            <p>Processing your message...</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
